@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"2a1b40b63305cb6e1b48c19e7b534c65","name":"JPetStore","statistic":{"failed":0,"broken":7,"skipped":1,"passed":10,"unknown":0,"total":18}},{"uid":"2c8837b97293ea01a164a5cd7048ad56","name":"Default suite","statistic":{"failed":0,"broken":1,"skipped":1,"passed":0,"unknown":0,"total":2}}]}
