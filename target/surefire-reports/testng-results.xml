@@ -2,49 +2,49 @@
 <testng-results retried="2" ignored="2" total="10" passed="5" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-10T14:20:20 IST" name="JPetStore" finished-at="2025-10-10T14:24:13 IST" duration-ms="232643">
+  <suite started-at="2025-11-05T17:55:53 IST" name="JPetStore" finished-at="2025-11-05T17:59:47 IST" duration-ms="234342">
     <groups>
     </groups>
-    <test started-at="2025-10-10T14:20:20 IST" name="VerifyHomePageTitle" finished-at="2025-10-10T14:20:24 IST" duration-ms="3904">
+    <test started-at="2025-11-05T17:55:53 IST" name="VerifyHomePageTitle" finished-at="2025-11-05T17:55:57 IST" duration-ms="4056">
       <class name="testcases.HomePageTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@4ed5eb72]" started-at="2025-10-10T14:20:20 IST" name="beforeTest" finished-at="2025-10-10T14:20:21 IST" duration-ms="666" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@1e63ec0b]" started-at="2025-11-05T17:55:53 IST" name="beforeTest" finished-at="2025-11-05T17:55:53 IST" duration-ms="684" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@31ee2fdb]]>
+                <![CDATA[org.testng.TestRunner@279dd959]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@4ed5eb72]" started-at="2025-10-10T14:20:21 IST" name="beforeMethod" finished-at="2025-10-10T14:20:21 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@1e63ec0b]" started-at="2025-11-05T17:55:53 IST" name="beforeMethod" finished-at="2025-11-05T17:55:53 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@31ee2fdb]]>
+                <![CDATA[org.testng.TestRunner@279dd959]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="VerifyHomePageTitle(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@4ed5eb72]" started-at="2025-10-10T14:20:21 IST" name="VerifyHomePageTitle" finished-at="2025-10-10T14:20:24 IST" duration-ms="3060" status="PASS">
+        <test-method signature="VerifyHomePageTitle(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@1e63ec0b]" started-at="2025-11-05T17:55:53 IST" name="VerifyHomePageTitle" finished-at="2025-11-05T17:55:56 IST" duration-ms="3189" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@31ee2fdb]]>
+                <![CDATA[org.testng.TestRunner@279dd959]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyHomePageTitle -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@4ed5eb72]" started-at="2025-10-10T14:20:24 IST" name="quit" finished-at="2025-10-10T14:20:24 IST" duration-ms="107" status="PASS">
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.HomePageTest@1e63ec0b]" started-at="2025-11-05T17:55:56 IST" name="quit" finished-at="2025-11-05T17:55:57 IST" duration-ms="112" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@31ee2fdb]]>
+                <![CDATA[org.testng.TestRunner@279dd959]]>
               </value>
             </param>
           </params>
@@ -53,46 +53,46 @@
         </test-method> <!-- quit -->
       </class> <!-- testcases.HomePageTest -->
     </test> <!-- VerifyHomePageTitle -->
-    <test started-at="2025-10-10T14:20:24 IST" name="VerifySignInButtonPresence" finished-at="2025-10-10T14:20:28 IST" duration-ms="3694">
+    <test started-at="2025-11-05T17:55:57 IST" name="VerifySignInButtonPresence" finished-at="2025-11-05T17:56:00 IST" duration-ms="3591">
       <class name="testcases.StoreEntryTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@dbd8e44]" started-at="2025-10-10T14:20:24 IST" name="beforeTest" finished-at="2025-10-10T14:20:24 IST" duration-ms="14" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@3e34ace1]" started-at="2025-11-05T17:55:57 IST" name="beforeTest" finished-at="2025-11-05T17:55:57 IST" duration-ms="17" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@681de87f]]>
+                <![CDATA[org.testng.TestRunner@5822ecda]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@dbd8e44]" started-at="2025-10-10T14:20:24 IST" name="beforeMethod" finished-at="2025-10-10T14:20:24 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@3e34ace1]" started-at="2025-11-05T17:55:57 IST" name="beforeMethod" finished-at="2025-11-05T17:55:57 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@681de87f]]>
+                <![CDATA[org.testng.TestRunner@5822ecda]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="VerifySignInButtonPresence(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@dbd8e44]" started-at="2025-10-10T14:20:24 IST" name="VerifySignInButtonPresence" finished-at="2025-10-10T14:20:28 IST" duration-ms="3570" status="PASS">
+        <test-method signature="VerifySignInButtonPresence(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@3e34ace1]" started-at="2025-11-05T17:55:57 IST" name="VerifySignInButtonPresence" finished-at="2025-11-05T17:56:00 IST" duration-ms="3474" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@681de87f]]>
+                <![CDATA[org.testng.TestRunner@5822ecda]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifySignInButtonPresence -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@dbd8e44]" started-at="2025-10-10T14:20:28 IST" name="quit" finished-at="2025-10-10T14:20:28 IST" duration-ms="105" status="PASS">
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@3e34ace1]" started-at="2025-11-05T17:56:00 IST" name="quit" finished-at="2025-11-05T17:56:00 IST" duration-ms="98" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@681de87f]]>
+                <![CDATA[org.testng.TestRunner@5822ecda]]>
               </value>
             </param>
           </params>
@@ -101,46 +101,46 @@
         </test-method> <!-- quit -->
       </class> <!-- testcases.StoreEntryTest -->
     </test> <!-- VerifySignInButtonPresence -->
-    <test started-at="2025-10-10T14:20:28 IST" name="VerifyStoreEntryTitle" finished-at="2025-10-10T14:20:31 IST" duration-ms="3524">
+    <test started-at="2025-11-05T17:56:00 IST" name="VerifyStoreEntryTitle" finished-at="2025-11-05T17:56:04 IST" duration-ms="3598">
       <class name="testcases.StoreEntryTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@79517588]" started-at="2025-10-10T14:20:28 IST" name="beforeTest" finished-at="2025-10-10T14:20:28 IST" duration-ms="11" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@5d018107]" started-at="2025-11-05T17:56:00 IST" name="beforeTest" finished-at="2025-11-05T17:56:00 IST" duration-ms="13" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@59a09be]]>
+                <![CDATA[org.testng.TestRunner@5d27b4c1]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@79517588]" started-at="2025-10-10T14:20:28 IST" name="beforeMethod" finished-at="2025-10-10T14:20:28 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@5d018107]" started-at="2025-11-05T17:56:00 IST" name="beforeMethod" finished-at="2025-11-05T17:56:00 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@59a09be]]>
+                <![CDATA[org.testng.TestRunner@5d27b4c1]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="VerifyStoreEntryTitle(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@79517588]" started-at="2025-10-10T14:20:28 IST" name="VerifyStoreEntryTitle" finished-at="2025-10-10T14:20:31 IST" duration-ms="3394" status="PASS">
+        <test-method signature="VerifyStoreEntryTitle(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@5d018107]" started-at="2025-11-05T17:56:00 IST" name="VerifyStoreEntryTitle" finished-at="2025-11-05T17:56:04 IST" duration-ms="3490" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@59a09be]]>
+                <![CDATA[org.testng.TestRunner@5d27b4c1]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyStoreEntryTitle -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@79517588]" started-at="2025-10-10T14:20:31 IST" name="quit" finished-at="2025-10-10T14:20:31 IST" duration-ms="113" status="PASS">
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@5d018107]" started-at="2025-11-05T17:56:04 IST" name="quit" finished-at="2025-11-05T17:56:04 IST" duration-ms="91" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@59a09be]]>
+                <![CDATA[org.testng.TestRunner@5d27b4c1]]>
               </value>
             </param>
           </params>
@@ -149,46 +149,46 @@
         </test-method> <!-- quit -->
       </class> <!-- testcases.StoreEntryTest -->
     </test> <!-- VerifyStoreEntryTitle -->
-    <test started-at="2025-10-10T14:20:31 IST" name="Verifylogin" finished-at="2025-10-10T14:20:40 IST" duration-ms="8256">
+    <test started-at="2025-11-05T17:56:04 IST" name="Verifylogin" finished-at="2025-11-05T17:56:12 IST" duration-ms="8128">
       <class name="testcases.StoreEntryTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@289710d9]" started-at="2025-10-10T14:20:31 IST" name="beforeTest" finished-at="2025-10-10T14:20:31 IST" duration-ms="22" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@62435e70]" started-at="2025-11-05T17:56:04 IST" name="beforeTest" finished-at="2025-11-05T17:56:04 IST" duration-ms="11" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@7e2bc2f4]]>
+                <![CDATA[org.testng.TestRunner@31693a86]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@289710d9]" started-at="2025-10-10T14:20:31 IST" name="beforeMethod" finished-at="2025-10-10T14:20:31 IST" duration-ms="1" status="PASS">
+        <test-method signature="Verifylogin(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@62435e70]" started-at="2025-11-05T17:56:04 IST" name="Verifylogin" finished-at="2025-11-05T17:56:12 IST" duration-ms="8026" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@7e2bc2f4]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="Verifylogin(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@289710d9]" started-at="2025-10-10T14:20:31 IST" name="Verifylogin" finished-at="2025-10-10T14:20:39 IST" duration-ms="8115" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@7e2bc2f4]]>
+                <![CDATA[org.testng.TestRunner@31693a86]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Verifylogin -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@289710d9]" started-at="2025-10-10T14:20:39 IST" name="quit" finished-at="2025-10-10T14:20:40 IST" duration-ms="115" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@62435e70]" started-at="2025-11-05T17:56:04 IST" name="beforeMethod" finished-at="2025-11-05T17:56:04 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@7e2bc2f4]]>
+                <![CDATA[org.testng.TestRunner@31693a86]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.StoreEntryTest@62435e70]" started-at="2025-11-05T17:56:12 IST" name="quit" finished-at="2025-11-05T17:56:12 IST" duration-ms="89" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@31693a86]]>
               </value>
             </param>
           </params>
@@ -197,46 +197,46 @@
         </test-method> <!-- quit -->
       </class> <!-- testcases.StoreEntryTest -->
     </test> <!-- Verifylogin -->
-    <test started-at="2025-10-10T14:20:40 IST" name="verifyAvailablePets" finished-at="2025-10-10T14:20:48 IST" duration-ms="8191">
+    <test started-at="2025-11-05T17:56:12 IST" name="verifyAvailablePets" finished-at="2025-11-05T17:56:21 IST" duration-ms="8793">
       <class name="testcases.DashBoardTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@6995bf68]" started-at="2025-10-10T14:20:40 IST" name="beforeTest" finished-at="2025-10-10T14:20:40 IST" duration-ms="11" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@7bc10d84]" started-at="2025-11-05T17:56:12 IST" name="beforeTest" finished-at="2025-11-05T17:56:12 IST" duration-ms="11" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@2f471037]]>
+                <![CDATA[org.testng.TestRunner@b34c7c9]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@6995bf68]" started-at="2025-10-10T14:20:40 IST" name="beforeMethod" finished-at="2025-10-10T14:20:40 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@7bc10d84]" started-at="2025-11-05T17:56:12 IST" name="beforeMethod" finished-at="2025-11-05T17:56:12 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@2f471037]]>
+                <![CDATA[org.testng.TestRunner@b34c7c9]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyAvailablePets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@6995bf68]" started-at="2025-10-10T14:20:40 IST" name="verifyAvailablePets" finished-at="2025-10-10T14:20:48 IST" duration-ms="8060" status="PASS">
+        <test-method signature="verifyAvailablePets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@7bc10d84]" started-at="2025-11-05T17:56:12 IST" name="verifyAvailablePets" finished-at="2025-11-05T17:56:21 IST" duration-ms="8684" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@2f471037]]>
+                <![CDATA[org.testng.TestRunner@b34c7c9]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAvailablePets -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@6995bf68]" started-at="2025-10-10T14:20:48 IST" name="quit" finished-at="2025-10-10T14:20:48 IST" duration-ms="117" status="PASS">
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@7bc10d84]" started-at="2025-11-05T17:56:21 IST" name="quit" finished-at="2025-11-05T17:56:21 IST" duration-ms="95" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@2f471037]]>
+                <![CDATA[org.testng.TestRunner@b34c7c9]]>
               </value>
             </param>
           </params>
@@ -245,65 +245,63 @@
         </test-method> <!-- quit -->
       </class> <!-- testcases.DashBoardTest -->
     </test> <!-- verifyAvailablePets -->
-    <test started-at="2025-10-10T14:20:48 IST" name="verifyAllPets" finished-at="2025-10-10T14:24:13 IST" duration-ms="204861">
+    <test started-at="2025-11-05T17:56:21 IST" name="verifyAllPets" finished-at="2025-11-05T17:59:47 IST" duration-ms="205938">
       <class name="testcases.DashBoardTest">
-        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:20:48 IST" name="beforeTest" finished-at="2025-10-10T14:20:48 IST" duration-ms="11" status="PASS">
+        <test-method is-config="true" signature="beforeTest(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:56:21 IST" name="beforeTest" finished-at="2025-11-05T17:56:21 IST" duration-ms="11" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:20:48 IST" name="beforeMethod" finished-at="2025-10-10T14:20:48 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:56:21 IST" name="beforeMethod" finished-at="2025-11-05T17:56:21 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method retried="true" signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:20:48 IST" name="verifyAllPets" finished-at="2025-10-10T14:21:56 IST" duration-ms="68288" status="SKIP">
+        <test-method retried="true" signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:56:21 IST" name="verifyAllPets" finished-at="2025-11-05T17:57:30 IST" duration-ms="68906" status="SKIP">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
               <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b010fffbd4ed1fc4b72ffae309b26312, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50784}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50784/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b010fffbd4ed1fc4b72ffae309b26312]]>
+Command: [78c7f8cca27f617c49b028b5b4d6fcd5, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63940}, goog:processID: 37076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63940/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 78c7f8cca27f617c49b028b5b4d6fcd5]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [b010fffbd4ed1fc4b72ffae309b26312, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50784}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50784/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: b010fffbd4ed1fc4b72ffae309b26312
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+Command: [78c7f8cca27f617c49b028b5b4d6fcd5, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63940}, goog:processID: 37076, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63940/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 78c7f8cca27f617c49b028b5b4d6fcd5
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -319,10 +317,8 @@ at keywords.GenericKeywords.getElement(GenericKeywords.java:141)
 at keywords.ApplicationKeywords.verifyTableEntitites(ApplicationKeywords.java:83)
 at driver.DriverScript.executeTest(DriverScript.java:78)
 at testcases.DashBoardTest.verifyAllPets(DashBoardTest.java:51)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
 at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
 at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
@@ -331,7 +327,7 @@ at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInv
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:819)
 at org.testng.TestRunner.run(TestRunner.java:619)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
@@ -357,52 +353,50 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAllPets -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:21:56 IST" name="beforeMethod" finished-at="2025-10-10T14:21:56 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:57:30 IST" name="beforeMethod" finished-at="2025-11-05T17:57:30 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method retried="true" signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:21:56 IST" name="verifyAllPets" finished-at="2025-10-10T14:23:04 IST" duration-ms="68211" status="SKIP">
+        <test-method retried="true" signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:57:30 IST" name="verifyAllPets" finished-at="2025-11-05T17:58:39 IST" duration-ms="68691" status="SKIP">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
               <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9e24dcb400e07b80e3c064e156f0b0ec, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65168}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65168/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 9e24dcb400e07b80e3c064e156f0b0ec]]>
+Command: [1ac247ee0f7cccc0acf3afe5f29070ac, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59935}, goog:processID: 33828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59935/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1ac247ee0f7cccc0acf3afe5f29070ac]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9e24dcb400e07b80e3c064e156f0b0ec, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65168}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65168/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 9e24dcb400e07b80e3c064e156f0b0ec
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+Command: [1ac247ee0f7cccc0acf3afe5f29070ac, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59935}, goog:processID: 33828, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59935/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1ac247ee0f7cccc0acf3afe5f29070ac
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -418,10 +412,8 @@ at keywords.GenericKeywords.getElement(GenericKeywords.java:141)
 at keywords.ApplicationKeywords.verifyTableEntitites(ApplicationKeywords.java:83)
 at driver.DriverScript.executeTest(DriverScript.java:78)
 at testcases.DashBoardTest.verifyAllPets(DashBoardTest.java:51)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
 at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
 at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:249)
@@ -430,7 +422,7 @@ at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInv
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:819)
 at org.testng.TestRunner.run(TestRunner.java:619)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
@@ -456,52 +448,50 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAllPets -->
-        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:23:04 IST" name="beforeMethod" finished-at="2025-10-10T14:23:04 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeMethod(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:58:39 IST" name="beforeMethod" finished-at="2025-11-05T17:58:39 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeMethod -->
-        <test-method signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:23:04 IST" name="verifyAllPets" finished-at="2025-10-10T14:24:12 IST" duration-ms="68194" status="FAIL">
+        <test-method signature="verifyAllPets(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:58:39 IST" name="verifyAllPets" finished-at="2025-11-05T17:59:47 IST" duration-ms="68188" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
               <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [074c126434df51b6dddd6bf352af7d27, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64721}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64721/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 074c126434df51b6dddd6bf352af7d27]]>
+Command: [9026744117450e2d87af7fbb7956c940, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53030}, goog:processID: 25908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53030/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9026744117450e2d87af7fbb7956c940]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//*[@id='Catalog']/table/tbody"}
-  (Session info: chrome=141.0.7390.55)
+  (Session info: chrome=142.0.7444.60)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: '4.17.0', revision: 'e52b1be057*'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [074c126434df51b6dddd6bf352af7d27, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64721}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64721/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 074c126434df51b6dddd6bf352af7d27
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+Command: [9026744117450e2d87af7fbb7956c940, findElement {using=xpath, value=//*[@id='Catalog']/table/tbody}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\MSI\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53030}, goog:processID: 25908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53030/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9026744117450e2d87af7fbb7956c940
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:185)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:134)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:51)
@@ -517,10 +507,8 @@ at keywords.GenericKeywords.getElement(GenericKeywords.java:141)
 at keywords.ApplicationKeywords.verifyTableEntitites(ApplicationKeywords.java:83)
 at driver.DriverScript.executeTest(DriverScript.java:78)
 at testcases.DashBoardTest.verifyAllPets(DashBoardTest.java:51)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
 at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
 at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:249)
@@ -529,7 +517,7 @@ at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInv
 at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
 at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
 at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
 at org.testng.TestRunner.privateRun(TestRunner.java:819)
 at org.testng.TestRunner.run(TestRunner.java:619)
 at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
@@ -555,11 +543,11 @@ at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAllPets -->
-        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@3568f9d2]" started-at="2025-10-10T14:24:12 IST" name="quit" finished-at="2025-10-10T14:24:13 IST" duration-ms="141" status="PASS">
+        <test-method is-config="true" signature="quit(org.testng.ITestContext)[pri:0, instance:testcases.DashBoardTest@557a1e2d]" started-at="2025-11-05T17:59:47 IST" name="quit" finished-at="2025-11-05T17:59:47 IST" duration-ms="123" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@6ebbc06]]>
+                <![CDATA[org.testng.TestRunner@1e194966]]>
               </value>
             </param>
           </params>

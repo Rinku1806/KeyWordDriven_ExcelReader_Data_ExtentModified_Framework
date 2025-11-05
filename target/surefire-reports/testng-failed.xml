@@ -7,7 +7,7 @@
   </listeners>
   <test thread-count="5" name="verifyAllPets(failed)" verbose="0">
     <parameter name="runmode" value="Y"/>
-    <parameter name="datafilpath" value="C:\\Users\\MSI\\eclipse-workspace\\KeyWordDrivenTestAutomation_ExtentModified\\src\\test\\resources\\data_Xls\\Data.xlsx"/>
+    <parameter name="datafilpath" value="C:\\Users\\MSI\\eclipse-workspace\\KeyWordDriven_ExcelReader_Data_ExtentModified_Framework\\src\\test\\resources\\data_Xls\\Data.xlsx"/>
     <parameter name="iteration" value="1"/>
     <parameter name="suitename" value="JPetStore"/>
     <classes>
